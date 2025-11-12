@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum de Fer - Desarrollador Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <img class="hero__avatar" src="IMG20251102234928.jpg" alt="Retrato profesional de Maria Fernanda Bonilla">
+      <div>
+        <p class="hero__subtitle">Maria Fernanda Bonilla Dominguez · TSU en Desarrollo y Gestión de Software</p>
+        <h1 class="hero__title">Modernizo procesos con soluciones de software confiables</h1>
+        <div class="hero__actions">
+          <a class="button" href="https://www.instagram.com/ferbonilladom/" target="_blank" rel="noopener">Instagram</a>
+          <a class="button button--whatsapp" href="https://wa.me/526182757076?text=Me%20interesa%20tu%20experiencia%2C%20%C2%BFpodemos%20hablarlo%20m%C3%A1s%20a%20detalle%3F" target="_blank" rel="noopener" aria-label="Enviar mensaje por WhatsApp">
+            <span aria-hidden="true">💬</span>
+            <span>WhatsApp</span>
+          </a>
+          <a class="button button--ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button button--ghost" href="#portfolio">Ver proyectos</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="perfil">
+      <div class="section__header">
+        <h2>Perfil profesional</h2>
+        <p>Soy técnico superior universitario en tecnologias de la informacion y en curso para ingenieria en Desarrollo y Gestión de Software con experiencia construyendo plataformas
+          financieras y administrativas para el sector público y privado. Combino análisis de requerimientos, desarrollo full-stack
+          y despliegues en la nube para entregar productos medibles y fáciles de mantener.</p>
+      </div>
+
+      <div class="grid grid--two">
+        <article class="card">
+          <h3>Fortalezas</h3>
+          <ul>
+            <li>Levantamiento de requisitos y documentación funcional</li>
+            <li>Integración de sistemas financieros y manejo de datos sensibles</li>
+            <li>Implementación de pipelines CI/CD y monitoreo de calidad</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Habilidades clave</h3>
+          <ul>
+            <li>React Native, React, Node.js, Express</li>
+            <li>Bases de datos relacionales (PostgreSQL, MySQL) y NoSQL (MongoDB)</li>
+            <li>Servicios AWS, Python para automatización y análisis</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--accent" id="experiencia">
+      <div class="section__header">
+        <h2>Experiencia destacada</h2>
+        <p>He trabajado con gobiernos estatales y entidades financieras implementando sistemas que automatizan decisiones y optimizan la experiencia del usuario final.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline__item">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Desarrollador trabajando en código">
+          <div>
+            <h3>Gobierno de Zacatecas · Sistema de chequeo financiero (2022)</h3>
+            <p>Consolidé un flujo de revisión presupuestal para la presidencia. El módulo de control de estatus y notificaciones
+              disminuyó en un 40% los cuellos de botella en aprobaciones y dejó trazabilidad clara para auditorías.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80" alt="Equipo de diseño y desarrollo en reunión">
+          <div>
+            <h3>Biblioteca Municipal de Juan Aldama · Motor de apartados (2021)</h3>
+            <p>Implementé un sistema de reservaciones para la biblioteca que sincroniza inventario físico y digital. Incluí un panel
+              para bibliotecarios y recordatorios por correo que aumentaron el uso de la plataforma en un 50%.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="section__header">
+        <h2>Proyectos seleccionados</h2>
+        <p>Selección de iniciativas donde apliqué análisis de datos, diseño de APIs y experiencia móvil para entregar valor continuo.</p>
+      </div>
+      <div class="grid grid--three">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=600&q=80" alt="Dashboard con métricas de negocio">
+          <h3>Pulse Analytics</h3>
+          <p>Base tecnológica reutilizable para un análisis bancario regional. Arquitectura Node.js + React Native con microservicios
+            integrados a APIs internas y reportes descargables en PDF.</p>
+          <a class="project-card__link" href="https://www.behance.net/" target="_blank" rel="noopener">Ver caso de estudio</a>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=600&q=80" alt="Aplicación móvil en manos de una persona">
+          <h3>Control Fiscal Zacatecas</h3>
+          <p>Suite de seguimiento presupuestal con dashboards en React y backend Express. Automatiza validaciones, genera bitácoras
+            y consolida KPIs diarios para la presidencia estatal.</p>
+          <a class="project-card__link" href="https://dribbble.com/" target="_blank" rel="noopener">Ver prototipos</a>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Persona programando en computadora portátil">
+          <h3>Biblioteca Viva</h3>
+          <p>Aplicación de apartados para la biblioteca de Juan Aldama. Incluye agenda en tiempo real, comunicación con lectores y
+            sincronización entre catálogo físico y digital.</p>
+          <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener">Ver repositorio</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="certificaciones">
+      <div class="section__header">
+        <h2>Certificaciones y formación continua</h2>
+        <p>Aprendizaje constante para mantenerme al día con la industria y fortalecer mi capacidad de entrega.</p>
+      </div>
+      <div class="grid grid--three">
+        <article class="card">
+          <h3>Amazon Web Services</h3>
+          <p>Certificación centrada en arquitecturas escalables, despliegues seguros y optimización de costos en la nube.</p>
+        </article>
+        <article class="card">
+          <h3>Python aplicado</h3>
+          <p>Automatización de procesos, análisis de datos y scripting para integraciones con servicios financieros.</p>
+        </article>
+        <article class="card">
+          <h3>Redes y telecomunicaciones</h3>
+          <p>Configuración de redes seguras, monitoreo y soportes de infraestructura para entornos híbridos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--accent" id="extra">
+      <div class="section__header">
+        <h2>Más allá del código</h2>
+        <p>Actividades que influyen en mi trabajo y en la manera en que colaboro con personas y equipos.</p>
+      </div>
+      <div class="grid grid--two">
+        <article class="card">
+          <h3>Certificado de estilista</h3>
+          <p>Ofrezco cortes y estilizado para caballero y dama bajo citas personalizadas. Aprendí la importancia del detalle y la
+            comunicación empática con cada cliente.</p>
+        </article>
+        <article class="card">
+          <h3>Box, dibujo y creatividad</h3>
+          <p>Practico box desde joven, lo cual fortalece mi disciplina y enfoque. Además, realizo ilustraciones personalizadas que
+            me ayudan a explorar nuevas formas de expresión visual.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--video" id="presentacion">
+      <div class="section__header">
+        <h2>Presentación personal</h2>
+        <p>Resumen breve de mi trayectoria, filosofía de trabajo y metas a futuro.</p>
+      </div>
+      <div class="video-card">
+        <iframe
+          src="https://www.youtube.com/embed/sjY3nngWDuE?rel=0"
+          title="Video de presentación de Maria Fernanda Bonilla"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="video-card__fallback">
+          <a href="https://youtu.be/sjY3nngWDuE" target="_blank" rel="noopener">Ver el video en YouTube</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h2>Contacto</h2>
+      <p>Durango · Disponible para proyectos presenciales, híbridos o remotos.</p>
+    </div>
+    <ul class="footer__links">
+      <li><a href="https://www.instagram.com/ferbonilladom/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://wa.me/526182757076?text=Me%20interesa%20tu%20experiencia%2C%20%C2%BFpodemos%20hablarlo%20m%C3%A1s%20a%20detalle%3F" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.twitter.com/" target="_blank" rel="noopener">Twitter</a></li>
+      <li><a href="https://medium.com/" target="_blank" rel="noopener">Blog en Medium</a></li>
+      <li><a href="mailto:fer.lopez.dev@example.com">Email</a></li>
+    </ul>
+    <p class="footer__note">© 2025 Fer López. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
+
